@@ -10,7 +10,7 @@
   
 <div align="center">
 <img
- src="https://cdn.discordapp.com/attachments/1561397933738434622/1580747749563830272/noi-komazawa.webp?ex=6b1c9990&is=6b1b4810&hm=74d673d623fe1c79baf15edcef561e774405689f71d29f4e1fc21b5850d95a20&" width="100%">
+ src="https://cdn.discordapp.com/attachments/1561397933738434622/1580747749563830272/noi-komazawa.webp?ex=6b1c9990&is=6b1b4810&hm=74d673d623fe1c79baf15edcef561e774405689f71d29f4e1fc21b5850d95a20&" width="90%">
 </div>
 <div align="center">
 <img src="https://cdn.discordapp.com/attachments/1561397933738434622/1580746996854296716/tumblr_98c94d0cf5b84bc58733275cc74128ab_6b5cb181_2048.png?ex=6b1c98dc&is=6b1b475c&hm=3bf89183d81b42826f21503c60c49b53c5218e4fa6f34d57746b7d29f34b4330&" width="100%">
